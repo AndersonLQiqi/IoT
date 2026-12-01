@@ -4,26 +4,23 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 
 ## Table of Contents
 - [Section 1 Folders](#section-1-folders)
-  - [Section 1 Hardware GIF Showcase](#section-1-hardware-gif-showcase)
+  - Onboard LED
+  - External LED
+  - External Button
+  - LED Breath (Khz/Current Control)
+  - I Love U (Morse Code Blink Effect)
 - [Section 2 Folders](#section-2-folders)
   - [Section 2 Hardware GIF Showcase](#section-2-hardware-gif-showcase)
 
 ---
 
-## Section 1 Folders
-- [Lab 1 — Task 1: LED Control](lab1/task1_led/)
-- [Lab 1 — Task 2: Sensor Reading](lab1/task2_sensor/)
-
-### Section 1 Hardware GIF Showcase
-
-#### Task 1: LED Control
-[![Section 1 Task 1 Real Hardware GIF](lab1/task1_led/physical_demo.gif)](lab1/task1_led/)
+### Section 1 Showcase
+#### Onboard LED Control
 
 - **Source Code:** [`lab1/task1_led/blink_led.py`](lab1/task1_led/blink_led.py)
 - **Circuit Schematic:** [`lab1/task1_led/circuit_diagram.png`](lab1/task1_led/circuit_diagram.png)
 
-#### Task 2: Sensor Reading
-[![Section 1 Task 2 Real Hardware GIF](lab1/task2_sensor/physical_demo.gif)](lab1/task2_sensor/)
+#### External LED 
 
 - **Source Code:** [`lab1/task2_sensor/read_sensor.py`](lab1/task2_sensor/read_sensor.py)
 - **Circuit Schematic:** [`lab1/task2_sensor/circuit_diagram.png`](lab1/task2_sensor/circuit_diagram.png)

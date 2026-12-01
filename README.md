@@ -26,7 +26,7 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 - **Circuit Schematic:** [`lab1/task2_sensor/circuit_diagram.png`](lab1/task2_sensor/circuit_diagram.png)
 
 ---
-
+<!--
 ## Section 2 Folders
 - [Lab 2 — Task 1: Actuator Control](lab2/task1_actuator/)
 - [Lab 2 — Task 2: Telemetry Loop](lab2/task2_telemetry/)
@@ -44,3 +44,4 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 
 - **Source Code:** [`lab2/task2_telemetry/send_telemetry.py`](lab2/task2_telemetry/send_telemetry.py)
 - **Circuit Schematic:** [`lab2/task2_telemetry/circuit_diagram.png`](lab2/task2_telemetry/circuit_diagram.png)
+-->

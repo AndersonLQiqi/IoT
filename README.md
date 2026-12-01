@@ -3,7 +3,7 @@
 Concise documentation for MicroPython / Thonny lab exercises, pairing source code, circuit schematics, and real hardware GIFs.
 
 ## Table of Contents
-- [Section 1 Folders](#section-1-folders)
+- [Section 1 Folders][Section1](https://github.com/AndersonLQiqi/IoT/tree/main/Section1)
   - Onboard LED
   - External LED
   - External Button

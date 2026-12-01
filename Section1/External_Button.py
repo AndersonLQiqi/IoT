@@ -3,7 +3,7 @@ import time
 
 led_external = Pin(1, Pin.OUT)
 onboard_led = Pin("LED", Pin.OUT)
-button = Pin(5, Pin.IN, Pin.PULL_UP)  # Wire: GP15 -> Button -> GND
+button = Pin(5, Pin.IN, Pin.PULL_UP)  # 3.3v -> Button -> GND
 
 led_state = False
 last_button_state = 1

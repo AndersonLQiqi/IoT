@@ -1,4 +1,4 @@
-# IoT Labs — Thonny & Hardware Showcase
+<img width="368" height="656" alt="breath" src="https://github.com/user-attachments/assets/104c13c7-ef54-4f85-8c24-c063df1b3ee7" /># IoT Labs — Thonny & Hardware Showcase
 
 Concise documentation for MicroPython / Thonny lab exercises, pairing source code, circuit schematics, and real hardware GIFs.
 
@@ -8,6 +8,7 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
   - External LED
   - External Button
   - LED Breath (Khz/Current Control)
+    ![Uploading breath.gif…](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/gif)
   - I Love U (Morse Code Blink Effect)
 - [Section 2 Folders](#section-2-folders)
   - 

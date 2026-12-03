@@ -8,7 +8,7 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
   - External LED
   - External Button
   - LED Breath (Khz/Current Control)
-    <img width="300" height="500" alt="breath" src="https://github.com/user-attachments/assets/104c13c7-ef54-4f85-8c24-c063df1b3ee7" />
+    <img width="200" height="300" alt="breath" src="https://github.com/user-attachments/assets/104c13c7-ef54-4f85-8c24-c063df1b3ee7" />
   - I Love U (Morse Code Blink Effect)
 - [Section 2 Folders](#section-2-folders)
   - 

@@ -9,6 +9,7 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
   - External Button
   - LED Breath (Khz/Current Control)
   - I Love U (Morse Code Blink Effect)
+  - Button + - Control (LED Levels control)
 - [Section 2 Folders](#section-2-folders)
   - 
 

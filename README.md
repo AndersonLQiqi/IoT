@@ -26,6 +26,14 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 - **Source Code:** [``]()
 - **Circuit Schematic:** [``]()
 
+#### Button +- Control
+
+- **Source Code:** [``]()
+- **Circuit Schematic:** [``]()
+  <p align="left">
+  <img width="200" height="300" alt="breath" src="DemoAsset/ZQ_Demonstration-ezgif.com-video-to-gif-converter" />
+  </p>
+
 
 #### LED Breath (Khz/Current Control)
   

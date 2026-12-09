@@ -4,14 +4,14 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 
 ## Table of Contents
 
-- [Section 1 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section1)
+## [Section 1 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section1)
   - Onboard LED
   - External LED
   - External Button
   - LED Breath (Khz/Current Control)
   - I Love U (Morse Code Blink Effect)
   - Button + - Control (LED Levels control)
-- [Section 2 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section2)
+## [Section 2 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section2)
   - 
 
 ---

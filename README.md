@@ -10,7 +10,7 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
   - LED Breath (Khz/Current Control)
   - I Love U (Morse Code Blink Effect)
   - Button + - Control (LED Levels control)
-- [Section 2 Folders](#section-2-folders)
+- [Section 2 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section2)
   - 
 
 ---
@@ -18,13 +18,19 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 ### Section 1 Showcase
 #### Onboard LED Control
 
-- **Source Code:** [``]()
+- **Source Code:** [`Onboard LED`](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/Onboard_LED.py)
 - **Circuit Schematic:** [``]()
+  <p align="left">
+  <img width="200" height="300" alt="breath" src="DemoAsset/OnboardLED-ezgif.com-video-to-gif-converter.gif" />
+  </p>
 
 #### External LED 
 
-- **Source Code:** [``]()
+- **Source Code:** [`External LED`](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/External_LED.py)
 - **Circuit Schematic:** [``]()
+  <p align="left">
+  <img width="200" height="300" alt="breath" src="DemoAsset/ExternalLED-ezgif.com-video-to-gif-converter.gif" />
+  </p>
 
 #### Button +- Control
 
@@ -40,7 +46,23 @@ Concise documentation for MicroPython / Thonny lab exercises, pairing source cod
 - **Source Code:** [`LED Breah`](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/LED_Breath.py)
 - **Circuit Schematic:** [``]()
   <p align="left">
-  <img width="200" height="300" alt="breath" src="https://github.com/user-attachments/assets/104c13c7-ef54-4f85-8c24-c063df1b3ee7" />
+  <img width="200" height="300" alt="breath" src="DemoAsset/BreathingLED-ezgif.com-video-to-gif-converter.gif" />
+  </p>
+  
+  #### External Button
+
+- **Source Code:** [`External Button`](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/External_Button.py)
+- **Circuit Schematic:** [``]()
+  <p align="left">
+  <img width="200" height="300" alt="breath" src="DemoAsset/ButtonLED-ezgif.com-video-to-gif-converter.gif" />
+  </p>
+  
+  #### I Love U (Morse Code)
+
+- **Source Code:** [`I Love U(MorseCode)`](https://github.com/AndersonLQiqi/IoT/tree/main/Section1/I_Love_U_MC.py)
+- **Circuit Schematic:** [``]()
+  <p align="left">
+  <img width="200" height="300" alt="breath" src="DemoAsset/I_Love_U-ezgif.com-video-to-gif-converter.gif" />
   </p>
 
 ---

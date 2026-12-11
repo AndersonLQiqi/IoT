@@ -1,8 +1,21 @@
-# IoT Labs — Thonny & Hardware Showcase
+# IoT Labs — Thonny & Hardware Understanding Showcase
 
 Concise documentation for MicroPython / Thonny lab exercises, pairing source code, circuit schematics, and real hardware GIFs.
+## Pre-Knowledge for Non-Enginering person
+
+
 
 ## Table of Contents
+
+Pre-Knowledge for Non-Engineering Person
+
+  1. Electricity States & Essential Formulas
+
+  2. How a Solderless Breadboard Works
+
+  3. What is a Datasheet & Raspberry Pi Pico W / Pico 2 W Pinout  
+
+  4. Golden Hardware Safety Rules Before Powering On
 
 ## [Section 1 Folders](https://github.com/AndersonLQiqi/IoT/tree/main/Section1)
   - Onboard LED

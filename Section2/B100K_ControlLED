@@ -1,0 +1,12 @@
+from machine import ADC, Pin, PWM
+from time import sleep
+
+potentiometer = ADC(27)
+led = PWM(Pin(18))
+led.freq(1000)
+
+while True:
+    value = potentiometer.read_u16()
+    led.duty_u16(value)
+    print(value)
+    sleep(0.05)
